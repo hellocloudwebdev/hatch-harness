@@ -142,3 +142,11 @@ pnpm --filter @ai-desktop/<package> test
 Design patterns and ported algorithms referenced in these specifications draw on:
 - **DeepSeek Harness (`dsh`)** — MIT License (algorithmic reimplementations with attribution).
 - **ZCode** — Apache-2.0 License (NOTICE preserved on ported policy functions).
+
+---
+
+## Support
+
+If you find this project helpful, consider supporting my work:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-neerajdeve-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/neerajdeve)
